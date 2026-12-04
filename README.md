@@ -369,6 +369,8 @@ Workflowets egne commits tæller som aktivitet, men kig forbi en gang imellem.
   licens ODbL. Krediteret i kortets footer.
 - **Kyst og landegrænser:** Danmarks kyst fra DAGI (Klimadatastyrelsen, via Dataforsyningen);
   nabolandene fra Natural Earth (public domain). Krediteret i kortets footer.
+- **Bynavne:** byerne, der kommer frem, når man zoomer ind, og deres positioner er fra
+  [GeoNames](https://www.geonames.org/), licens CC BY 4.0. Krediteret i kortets info-panel.
 
 Kortet er lavet som en demonstration, ikke som en driftet tjeneste fra Energinet. Brug
 det som sådan.
