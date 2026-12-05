@@ -314,6 +314,7 @@ ikke offentlige, så laget er statisk topologi.
 | `README.md` | Denne fil |
 | `robots.txt`, `sitemap.xml`, `llms.txt` | Til søgemaskiner og AI-søgemaskiner. `llms.txt` beskriver kortet, kilderne og hvad der er beregnet. Ret den, hvis kortet ændrer sig |
 | `404.html` | Siden for en forkert adresse på el.gridkort.dk. Har samme beacon, se [Besøgsstatistik](#besøgsstatistik) |
+| `manifest.webmanifest`, `sw.js`, `apple-touch-icon.png`, `icon-*.png` | Gør kortet til en app på telefonen, se [Installér som app](#installér-som-app) |
 | `tv2/index.html` | Sender `el.gridkort.dk/tv2` videre til TV 2-indslaget. Se [TV 2-indslag i kiosk-tilstand](#tv-2-indslag-i-kiosk-tilstand). Har samme beacon, se [Besøgsstatistik](#besøgsstatistik) |
 
 Kortet virker **uden** `hist.json` — så bruger det den historik der er bygget ind i
@@ -325,6 +326,22 @@ Fordi workflowet committer `data.json`, får repoet en lille commit hver gang ta
 ændrer sig. Det er meningen, og det fylder næsten ingenting.
 
 ---
+
+## Installér som app
+
+Kortet kan lægges på telefonens hjemmeskærm og åbner så i fuld skærm som en app. På Android (Chrome, Edge,
+Samsung Internet) viser kortet knappen **Installér som app** under toppen, så snart browseren siger, at det kan
+installeres (`beforeinstallprompt`). Ét tryk åbner browserens egen installationsdialog. iOS har ingen dialog,
+som en side kan åbne. På iPhone og iPad viser samme knap derfor de tre trin i Del-menuen (Del, Føj til
+hjemmeskærm, Tilføj). Knappen kan lukkes med × (væk i 30 dage) og står også i det åbne ark under "Vis
+detaljer". Den vises kun på telefon og tablet, aldrig i selve appen og aldrig i kiosk.
+
+`manifest.webmanifest` beskriver appen. Ikonerne tegnes ud fra fanebladsikonet med `node app-icons.js
+<denne mappe>` i kilde-repoet. `sw.js` er service workeren. Den gemmer intet: sideindlæsninger går til nettet
+som før, og kun når telefonen er offline, svarer den selv med en kort "Ingen forbindelse"-side. `data.json`,
+`hist.json`, `prices.json` og `api.gridkort.dk` går uden om den, så tallene er lige så friske som før. Skal den
+fjernes igen, står fremgangsmåden øverst i `sw.js`. `cloudflare/assemble.js` tager filerne med til Cloudflare.
+Test: `test/install.test.js`.
 
 ## TV 2-indslag i kiosk-tilstand
 
