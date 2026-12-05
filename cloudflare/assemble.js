@@ -17,6 +17,13 @@ const FILES = [
   'sitemap.xml',
   'llms.txt',
   'preview.png',
+  // installable as an app (see README, "Installer som app")
+  'manifest.webmanifest',
+  'sw.js',
+  'apple-touch-icon.png',
+  'icon-192.png',
+  'icon-512.png',
+  'icon-maskable-512.png',
   'data.json',
   'hist.json',
   'prices.json',
