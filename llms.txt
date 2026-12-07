@@ -1,6 +1,6 @@
 # Danmarks Elnet · Live
 
-> Interaktivt 3D-kort over det danske elsystem lige nu: produktion, CO₂-intensitet, udveksling med nabolandene og day-ahead-priser, med 30 dages historik. Bygget på åbne data fra Energinet Energi Data Service. Et uafhængigt sideprojekt af Sebastian Bertelsen Wolf og ikke et officielt Energinet-værktøj.
+> Interaktivt 3D-kort over det danske elsystem lige nu: produktion, CO₂-intensitet, udveksling med nabolandene og day-ahead-priser, med 30 dages historik. Bygget på åbne data fra Energinet Energi Data Service. Et projekt fra NorthernWolf AI af Sebastian Bertelsen Wolf og ikke et officielt Energinet-værktøj.
 
 - [Danmarks Elnet](https://el.gridkort.dk/): selve kortet. Gratis, ingen oprettelse, dansk og engelsk (`?lang=en`), kiosk-tilstand med `?kiosk`.
 - [gridkort.dk](https://gridkort.dk/): forsiden med søsterkortet Danmarks Vindmøller.
@@ -32,4 +32,4 @@ Kortet henter først sine tal gennem en lille proxy, der spørger Energinet og h
 
 ## English
 
-Danmarks Elnet (Denmark's Power Grid) is an interactive 3D map of the Danish power system right now: total generation, offshore and onshore wind, solar, CO₂ intensity, flows on each of the nine links (eight cross-border plus the Great Belt link between DK1 and DK2) and day-ahead prices in DK1 and DK2, with 30 days of hourly history and the upcoming quarter-hour prices through tomorrow evening, where a button ("When is it cheapest?") marks the cheapest consecutive 1, 3 and 8 hours ahead. Figures come from Energinet's open Energi Data Service and are typically 1-2 minutes old; if they are more than 3 hours old the map shows OFFLINE. Per-wind-farm output is an estimate, marked ≈. An independent side project by Sebastian Bertelsen Wolf, not an official Energinet tool.
+Danmarks Elnet (Denmark's Power Grid) is an interactive 3D map of the Danish power system right now: total generation, offshore and onshore wind, solar, CO₂ intensity, flows on each of the nine links (eight cross-border plus the Great Belt link between DK1 and DK2) and day-ahead prices in DK1 and DK2, with 30 days of hourly history and the upcoming quarter-hour prices through tomorrow evening, where a button ("When is it cheapest?") marks the cheapest consecutive 1, 3 and 8 hours ahead. Figures come from Energinet's open Energi Data Service and are typically 1-2 minutes old; if they are more than 3 hours old the map shows OFFLINE. Per-wind-farm output is an estimate, marked ≈. A project by NorthernWolf AI (Sebastian Bertelsen Wolf), not an official Energinet tool.
