@@ -315,6 +315,7 @@ ikke offentlige, så laget er statisk topologi.
 | `robots.txt`, `sitemap.xml`, `llms.txt` | Til søgemaskiner og AI-søgemaskiner. `llms.txt` beskriver kortet, kilderne og hvad der er beregnet. Ret den, hvis kortet ændrer sig |
 | `404.html` | Siden for en forkert adresse på el.gridkort.dk. Har samme beacon, se [Besøgsstatistik](#besøgsstatistik) |
 | `manifest.webmanifest`, `sw.js`, `apple-touch-icon.png`, `icon-*.png` | Gør kortet til en app på telefonen, se [Installér som app](#installér-som-app) |
+| `favicon.ico`, `favicon.svg` | Fanebladsikonet som filer (Google og browsere spørger efter `/favicon.ico`); tegnes af `app-icons.js` i danmarks-elnet |
 | `tv2/index.html` | Sender `el.gridkort.dk/tv2` videre til TV 2-indslaget. Se [TV 2-indslag i kiosk-tilstand](#tv-2-indslag-i-kiosk-tilstand). Har samme beacon, se [Besøgsstatistik](#besøgsstatistik) |
 
 Kortet virker **uden** `hist.json` — så bruger det den historik der er bygget ind i

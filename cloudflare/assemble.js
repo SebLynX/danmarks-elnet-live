@@ -24,6 +24,9 @@ const FILES = [
   'icon-192.png',
   'icon-512.png',
   'icon-maskable-512.png',
+  // the tab icon as files (see test/favicon.test.js)
+  'favicon.ico',
+  'favicon.svg',
   'data.json',
   'hist.json',
   'prices.json',
